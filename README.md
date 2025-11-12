@@ -3,6 +3,8 @@
 
 The aim of this project is to build a package that makes it easier to use and visualise Florence Nightingale's data on mortality during the Crimean War. 
 
+This code is licensed under the MIT license, details of which can be found in the license section of the project repository. 
+
 ``` r
 # It's important to first load the package, so that functions are available
 library(nightingale)
